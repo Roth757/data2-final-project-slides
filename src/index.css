@@ -1,0 +1,49 @@
+@import '@fontsource-variable/inter';
+@import 'katex/dist/katex.min.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-canvas text-ink antialiased;
+  font-feature-settings: 'cv11', 'ss01', 'tnum';
+  overflow: hidden;
+}
+
+.katex {
+  font-size: 1.15em;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Recharts text inherits theme colour */
+.recharts-text {
+  fill: rgb(var(--muted));
+}
+.recharts-cartesian-axis-tick-value {
+  font-size: 15px;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgb(var(--line));
+  border-radius: 3px;
+}
+
+.formula-card .katex-display > .katex {
+  font-size: 1.9em;
+}
+.formula-card .katex-display {
+  margin: 0.6em 0;
+}
